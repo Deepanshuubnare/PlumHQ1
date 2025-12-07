@@ -1,16 +1,38 @@
-# React + Vite
+# HealthCurator.ai - AI-Based Health News Curator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**HealthCurator.ai** is an intelligent mobile-first web application that transforms complex, jargon-heavy health news into simple, digestible daily feeds. It leverages **Google's Gemini 2.5 Flash** model to auto-summarize articles into a "TL;DR" format and simplifies technical medical text into easy-to-read language.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 1. Project Setup & Demo
 
-## React Compiler
+### **Prerequisites**
+* **Node.js** (v14 or higher)
+* **Gemini API Key** (Get one for free at [Google AI Studio](https://aistudio.google.com/app/apikey))
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### **Installation**
+1.  **Clone the repository:**
+    ```bash
+    git clone <your-repo-url>
+    cd health-news-curator
+    ```
 
-## Expanding the ESLint configuration
+2.  **Install dependencies:**
+    This project uses `lucide-react` for icons.
+    ```bash
+    npm install
+    npm install lucide-react
+    ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+3.  **Tailwind CSS Setup:**
+    If Tailwind is not already configured in your environment:
+    ```bash
+    npm install -D tailwindcss postcss autoprefixer
+    npx tailwindcss init -p
+    ```
+    *Ensure your `tailwind.config.js` includes your file paths (e.g., `./src/**/*.{js,jsx}`).*
+
+### **Running Locally**
+Start the development server:
+```bash
+npm start
